@@ -13,6 +13,9 @@ EXCUSE = (
 
 
 def main() -> None:
+    assert 1 <= len(EXCUSE) <= 200, (
+        f"Excuse length must be 1-200 characters, got {len(EXCUSE)}"
+    )
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     OUTPUT_FILE.write_text(f"{EXCUSE}\n", encoding="utf-8")
 
